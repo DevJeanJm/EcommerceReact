@@ -33,7 +33,7 @@ function Perfumes(){
      return (
         <div>
             <h1>{perfume.detail.name}</h1>
-            <img src={} alt={perfume.detail.name} />
+            
         </div>
      )   
 }
