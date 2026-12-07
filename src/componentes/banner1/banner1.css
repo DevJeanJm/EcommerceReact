@@ -1,0 +1,29 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+
+:root{
+    --vinho: #542B36;
+    --bege: #C2A36B;
+    --preto:#171513;
+    --branco:#F3EFE7;
+    --font-titulo: "Cormorant Garamond", serif;
+    --font-cinzel: "Cinzel Decorative", serif;
+    --font-Playfair: "Playfair Display", serif;
+    --font-Jakarta-Sans: "Plus Jakarta Sans", sans-serif;
+ }
+.banner1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #542B36;
+    height: 30px;
+    border-radius: 0px 0px 10px 10px;
+    padding-top: 5vh;
+    padding-bottom: 3vh;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.25);
+}
+p{
+    font-family: var(--font-Jakarta-Sans);
+    color: var(--branco);
+}
