@@ -1,0 +1,289 @@
+{
+"products" : [
+    {
+      "lede": "Uma fragrância sofisticada que combina a suculência da maçã com especiarias aromáticas, lavanda e uma base cremosa de baunilha e madeiras.",
+      "detail": {
+        "name": "Layton",
+        "image": "https://www.google.com/search?tbm=isch&q=Parfums+de+Marly+Layton+perfume+bottle",
+        "house": "Parfums de Marly",
+        "concentration": "eau de parfum",
+        "family": "Wood & Root",
+        "subfamily": "Velvet Sweet",
+        "pyramid": {
+          "top": ["Apple", "Bergamot", "Cardamom"],
+          "heart": ["Lavender", "Violet", "Geranium"],
+          "base": ["Patchouli", "Vanilla", "Guaiac Wood", "Praline"]
+        },
+        "character": "Doce, quente e envolvente, apresenta uma abertura frutada e fresca que evolui para um coração aromático e uma base amadeirada e cremosa.",
+        "character_words": ["sweet", "warm", "fresh", "herbal"],
+        "signature_materials": ["Patchouli", "Guaiac Wood"]
+      }
+    },
+    {
+      "lede": "Uma fragrância luxuosa e misteriosa que une açafrão, jasmim e acordes ambarados em uma composição luminosa.",
+      "detail": {
+        "name": "Baccarat Rouge 540",
+        "image": "https://www.google.com/search?tbm=isch&q=Maison+Francis+Kurkdjian+Baccarat+Rouge+540+bottle",
+        "house": "Maison Francis Kurkdjian",
+        "concentration": "eau de parfum",
+        "family": "Amber",
+        "subfamily": "Woody Amber",
+        "pyramid": {
+          "top": ["Saffron", "Jasmine"],
+          "heart": ["Amberwood", "Ambergris Accord"],
+          "base": ["Fir Resin", "Cedar"]
+        },
+        "character": "Elegante, radiante e envolvente, combina nuances adocicadas e ambaradas com um fundo amadeirado sofisticado.",
+        "character_words": ["amber", "sweet", "woody", "radiant"],
+        "signature_materials": ["Saffron", "Amberwood"]
+      }
+    },
+    {
+      "lede": "Uma fragrância poderosa e sofisticada que apresenta uma combinação de abacaxi, frutas cítricas e madeiras nobres.",
+      "detail": {
+        "name": "Aventus",
+        "image": "https://www.google.com/search?tbm=isch&q=Creed+Aventus+perfume+bottle",
+        "house": "Creed",
+        "concentration": "eau de parfum",
+        "family": "Citrus",
+        "subfamily": "Fruity Woody",
+        "pyramid": {
+          "top": ["Pineapple", "Blackcurrant", "Bergamot", "Apple"],
+          "heart": ["Birch", "Patchouli", "Rose", "Jasmine"],
+          "base": ["Musk", "Oakmoss", "Ambergris", "Vanilla"]
+        },
+        "character": "Marcante, elegante e versátil, combina frescor frutado com nuances esfumaçadas e uma base amadeirada refinada.",
+        "character_words": ["fresh", "fruity", "smoky", "woody"],
+        "signature_materials": ["Pineapple", "Birch"]
+      }
+    },
+    {
+      "lede": "Uma fragrância intensa e acolhedora que mistura baunilha, tabaco e especiarias em uma composição sofisticada.",
+      "detail": {
+        "name": "Tobacco Vanille",
+        "image": "https://www.google.com/search?tbm=isch&q=Tom+Ford+Tobacco+Vanille+perfume+bottle",
+        "house": "Tom Ford",
+        "concentration": "eau de parfum",
+        "family": "Amber",
+        "subfamily": "Spicy Gourmand",
+        "pyramid": {
+          "top": ["Tobacco Leaf", "Spicy Notes"],
+          "heart": ["Vanilla", "Cacao", "Tonka Bean"],
+          "base": ["Dried Fruits", "Woody Notes"]
+        },
+        "character": "Quente, intenso e adocicado, apresenta uma personalidade envolvente com destaque para o tabaco e a baunilha.",
+        "character_words": ["warm", "sweet", "spicy", "rich"],
+        "signature_materials": ["Tobacco Leaf", "Vanilla"]
+      }
+    },
+    {
+      "lede": "Uma fragrância elegante e misteriosa que combina madeiras preciosas, especiarias e acordes suaves de baunilha.",
+      "detail": {
+        "name": "Oud Wood",
+        "image": "https://www.google.com/search?tbm=isch&q=Tom+Ford+Oud+Wood+perfume+bottle",
+        "house": "Tom Ford",
+        "concentration": "eau de parfum",
+        "family": "Wood & Root",
+        "subfamily": "Smoky Woods",
+        "pyramid": {
+          "top": ["Rosewood", "Cardamom", "Chinese Pepper"],
+          "heart": ["Oud", "Sandalwood", "Vetiver"],
+          "base": ["Tonka Bean", "Vanilla", "Amber"]
+        },
+        "character": "Amadeirado, sofisticado e discreto, apresenta especiarias refinadas e madeiras envolventes com um toque cremoso.",
+        "character_words": ["woody", "warm", "spicy", "elegant"],
+        "signature_materials": ["Oud", "Sandalwood"]
+      }
+    },
+    {
+      "lede": "Uma fragrância floral e romântica que combina lichia, ruibarbo e rosa turca em uma composição delicada e sofisticada.",
+      "detail": {
+        "name": "Delina",
+        "image": "https://www.google.com/search?tbm=isch&q=Parfums+de+Marly+Delina+perfume+bottle",
+        "house": "Parfums de Marly",
+        "concentration": "eau de parfum",
+        "family": "Floral",
+        "subfamily": "Fruity Floral",
+        "pyramid": {
+          "top": ["Rhubarb", "Lychee", "Bergamot"],
+          "heart": ["Turkish Rose", "Peony", "Vanilla"],
+          "base": ["Cashmeran", "Musk", "Cedar"]
+        },
+        "character": "Romântico, delicado e luminoso, combina flores elegantes com frutas suculentas e uma base macia e almiscarada.",
+        "character_words": ["floral", "fruity", "romantic", "fresh"],
+        "signature_materials": ["Turkish Rose", "Lychee"]
+      }
+    },
+    {
+      "lede": "Uma fragrância envolvente que mistura mel, tabaco e lavanda com nuances cítricas e especiarias refinadas.",
+      "detail": {
+        "name": "Naxos",
+        "image": "https://www.google.com/search?tbm=isch&q=Xerjoff+Naxos+perfume+bottle",
+        "house": "Xerjoff",
+        "concentration": "eau de parfum",
+        "family": "Amber",
+        "subfamily": "Honey Tobacco",
+        "pyramid": {
+          "top": ["Bergamot", "Lemon", "Lavender"],
+          "heart": ["Honey", "Cinnamon", "Cashmeran", "Jasmine"],
+          "base": ["Tobacco Leaf", "Vanilla", "Tonka Bean"]
+        },
+        "character": "Quente, sofisticado e adocicado, apresenta uma combinação harmoniosa de mel, tabaco e notas aromáticas.",
+        "character_words": ["sweet", "warm", "aromatic", "rich"],
+        "signature_materials": ["Honey", "Tobacco Leaf"]
+      }
+    },
+    {
+      "lede": "Uma fragrância marcante e sedutora que combina conhaque, canela e baunilha em uma composição gourmand sofisticada.",
+      "detail": {
+        "name": "Angels' Share",
+        "image": "https://www.google.com/search?tbm=isch&q=Kilian+Angels+Share+perfume+bottle",
+        "house": "Kilian Paris",
+        "concentration": "eau de parfum",
+        "family": "Amber",
+        "subfamily": "Gourmand Spicy",
+        "pyramid": {
+          "top": ["Cognac"],
+          "heart": ["Cinnamon", "Tonka Bean", "Oak"],
+          "base": ["Vanilla", "Praline", "Sandalwood"]
+        },
+        "character": "Doce, licoroso e envolvente, apresenta uma personalidade quente com nuances de conhaque e especiarias.",
+        "character_words": ["boozy", "sweet", "warm", "gourmand"],
+        "signature_materials": ["Cognac", "Cinnamon"]
+      }
+    },
+    {
+      "lede": "Uma composição fresca e sofisticada que combina abacaxi, musgo de carvalho e madeiras em uma fragrância versátil.",
+      "detail": {
+        "name": "Hacivat",
+        "image": "https://www.google.com/search?tbm=isch&q=Nishane+Hacivat+perfume+bottle",
+        "house": "Nishane",
+        "concentration": "extrait de parfum",
+        "family": "Citrus",
+        "subfamily": "Fruity Chypre",
+        "pyramid": {
+          "top": ["Pineapple", "Grapefruit", "Bergamot"],
+          "heart": ["Jasmine", "Patchouli", "Cedarwood"],
+          "base": ["Oakmoss", "Woody Notes"]
+        },
+        "character": "Fresco, elegante e intenso, combina frutas cítricas com uma base verde, amadeirada e sofisticada.",
+        "character_words": ["fresh", "fruity", "green", "woody"],
+        "signature_materials": ["Pineapple", "Oakmoss"]
+      }
+    },
+    {
+      "lede": "Uma fragrância cremosa e sofisticada que combina sândalo, couro e notas aromáticas em uma composição marcante.",
+      "detail": {
+        "name": "Santal 33",
+        "image": "https://www.google.com/search?tbm=isch&q=Le+Labo+Santal+33+perfume+bottle",
+        "house": "Le Labo",
+        "concentration": "eau de parfum",
+        "family": "Wood & Root",
+        "subfamily": "Dry Woody",
+        "pyramid": {
+          "top": ["Cardamom", "Violet", "Iris"],
+          "heart": ["Sandalwood", "Papyrus", "Cedarwood"],
+          "base": ["Leather", "Musk", "Amber"]
+        },
+        "character": "Seco, amadeirado e elegante, apresenta uma personalidade marcante com nuances de couro e madeiras cremosas.",
+        "character_words": ["woody", "dry", "leathery", "warm"],
+        "signature_materials": ["Sandalwood", "Cardamom"]
+      }
+    },
+    {
+      "lede": "Uma fragrância tropical e vibrante que combina frutas suculentas, cítricos e almíscar em uma composição luminosa.",
+      "detail": {
+        "name": "Erba Pura",
+        "image": "https://www.google.com/search?tbm=isch&q=Xerjoff+Erba+Pura+perfume+bottle",
+        "house": "Xerjoff",
+        "concentration": "eau de parfum",
+        "family": "Fruity",
+        "subfamily": "Fruity Musk",
+        "pyramid": {
+          "top": ["Sicilian Orange", "Calabrian Bergamot", "Lemon"],
+          "heart": ["Mediterranean Fruits"],
+          "base": ["White Musk", "Amber", "Vanilla"]
+        },
+        "character": "Frutado, vibrante e adocicado, apresenta uma combinação tropical e envolvente com uma base almiscarada.",
+        "character_words": ["fruity", "sweet", "fresh", "musky"],
+        "signature_materials": ["Mediterranean Fruits", "White Musk"]
+      }
+    },
+    {
+      "lede": "Uma fragrância intensa e elegante que combina oud, açafrão e especiarias em uma composição amadeirada e poderosa.",
+      "detail": {
+        "name": "Oud for Greatness",
+        "image": "https://www.google.com/search?tbm=isch&q=Initio+Oud+for+Greatness+perfume+bottle",
+        "house": "Initio Parfums Privés",
+        "concentration": "eau de parfum",
+        "family": "Wood & Root",
+        "subfamily": "Spicy Oud",
+        "pyramid": {
+          "top": ["Saffron", "Nutmeg", "Lavender"],
+          "heart": ["Natural Oud"],
+          "base": ["Patchouli", "Musk"]
+        },
+        "character": "Intenso, misterioso e sofisticado, apresenta uma personalidade marcante dominada por madeiras e especiarias.",
+        "character_words": ["woody", "spicy", "intense", "mysterious"],
+        "signature_materials": ["Oud", "Saffron"]
+      }
+    },
+    {
+      "lede": "Uma fragrância fresca e refinada que combina cítricos, chá preto e madeiras em uma composição moderna e elegante.",
+      "detail": {
+        "name": "Imagination",
+        "image": "https://www.google.com/search?tbm=isch&q=Louis+Vuitton+Imagination+perfume+bottle",
+        "house": "Louis Vuitton",
+        "concentration": "eau de parfum",
+        "family": "Citrus",
+        "subfamily": "Fresh Aromatic",
+        "pyramid": {
+          "top": ["Citron", "Calabrian Bergamot", "Sicilian Orange"],
+          "heart": ["Neroli", "Ceylon Cinnamon", "Ginger"],
+          "base": ["Black Tea", "Ambrox", "Guaiac Wood", "Olibanum"]
+        },
+        "character": "Fresco, luminoso e sofisticado, apresenta uma combinação cítrica e aromática com fundo amadeirado e elegante.",
+        "character_words": ["fresh", "citrus", "aromatic", "clean"],
+        "signature_materials": ["Black Tea", "Ambrox"]
+      }
+    },
+    {
+      "lede": "Uma fragrância envolvente e sofisticada que combina baunilha, especiarias e notas cremosas em uma composição gourmand.",
+      "detail": {
+        "name": "Ani",
+        "image": "https://www.google.com/search?tbm=isch&q=Nishane+Ani+perfume+bottle",
+        "house": "Nishane",
+        "concentration": "extrait de parfum",
+        "family": "Amber",
+        "subfamily": "Vanilla Spicy",
+        "pyramid": {
+          "top": ["Ginger", "Bergamot", "Green Notes", "Pink Pepper"],
+          "heart": ["Blackcurrant", "Turkish Rose", "Cardamom"],
+          "base": ["Vanilla", "Benzoin", "Sandalwood", "Musk", "Patchouli"]
+        },
+        "character": "Quente, cremoso e especiado, apresenta uma abertura vibrante que evolui para uma base adocicada e envolvente.",
+        "character_words": ["warm", "sweet", "spicy", "creamy"],
+        "signature_materials": ["Vanilla", "Ginger"]
+      }
+    },
+    {
+      "lede": "Uma fragrância sofisticada e delicada que combina figo, chá preto e madeiras cremosas em uma composição intimista.",
+      "detail": {
+        "name": "Gris Charnel",
+        "image": "https://www.google.com/search?tbm=isch&q=BDK+Parfums+Gris+Charnel+perfume+bottle",
+        "house": "BDK Parfums",
+        "concentration": "eau de parfum",
+        "family": "Wood & Root",
+        "subfamily": "Creamy Spicy Woods",
+        "pyramid": {
+          "top": ["Cardamom", "Fig", "Black Tea"],
+          "heart": ["Iris", "Bourbon Vetiver"],
+          "base": ["Sandalwood", "Tonka Bean"]
+        },
+        "character": "Aconchegante, cremoso e elegante, apresenta nuances de figo e chá envolvidas por madeiras suaves e especiarias.",
+        "character_words": ["creamy", "woody", "warm", "elegant"],
+        "signature_materials": ["Fig", "Sandalwood"]
+      }
+    }
+  ]
+}
