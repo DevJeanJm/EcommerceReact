@@ -1,67 +1,68 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
-
-
-:root{
-    --vinho: #542B36;
-    --bege: #C2A36B;
-    --preto:#171513;
-    --branco:#F3EFE7;
-    --font-titulo: "Cormorant Garamond", serif;
-    --font-cinzel: "Cinzel Decorative", serif;
-    --font-Playfair: "Playfair Display", serif;
-    --font-Jakarta-Sans: "Plus Jakarta Sans", sans-serif;
- }
-.bannerLoja{
+.bannerLoja {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    flex-direction: row;
-    background-color: #542B36;
-    height: 15vh; 
-    padding-top: 5vh;
-    gap: 25vw;
+    flex-wrap: wrap;
+    gap: 24px;
+    background-color: var(--vinho);
+    padding: 3vh 6vw;
 }
-h1{
+
+.bannerLoja .logo {
+    width: clamp(64px, 10vw, 140px);
+    height: auto;
+}
+
+.bannerOficial {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.bannerOficial h1 {
     font-family: var(--font-titulo);
-    font-size: 6rem;
+    font-size: clamp(2.5rem, 7vw, 6rem);
+    font-weight: 500;
     color: var(--branco);
+    line-height: 1;
 }
-sub{
+
+.bannerOficial .subtitulo {
     font-family: var(--font-cinzel);
     font-size: 1rem;
     color: var(--branco);
 }
-.bannerOficial{
+
+.buttonArea {
     display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: row;
-}
-.bannerLoja>img{
-    width: 10vw;
-    height: 10vw;
-}
-.bannerOficial>.text{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-}
-.buttonArea{
-    display:flex;
-    flex-direction: row;
     gap: 10px;
-    
 }
-button{
+
+.iconButton {
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 5px;
+    padding: 4px;
     border: none;
-    background-color: #542B36;
+    border-radius: 5px;
+    background-color: var(--vinho);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
 }
-button>img{
+
+.iconButton:hover,
+.iconButton:focus-visible {
+    background-color: var(--vinho-claro);
+}
+
+.iconButton img {
     width: 32px;
     height: 32px;
+}
+
+@media (max-width: 700px) {
+    .bannerLoja {
+        justify-content: center;
+    }
 }

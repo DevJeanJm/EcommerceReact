@@ -1,32 +1,25 @@
 import './navbar.css'
 
-function Navbar(){
-     return (
-        <div className="navbar">
+// Os links levam às seções da página. Quando houver páginas separadas,
+// troque por rotas (ex.: react-router).
+const links = [
+    { href: '#nicho', texto: 'Perfumes Nicho' },
+    { href: '#arabes', texto: 'Perfumes Árabes' },
+    { href: '#exclusivos', texto: 'Perfumes Exclusivos' },
+]
+
+function Navbar() {
+    return (
+        <nav className="navbar">
             <ul>
-                <li>
-                <a href="">
-                    Perfumes Nicho
-                </a>
-                </li>
-
-                <li>
-                <a href="">
-                Perfumes Árabes
-                </a>
-                </li>
-            
-                <li>
-                <a href="">
-                Perfumes Exclusivos
-                </a>
-                </li>
-                
+                {links.map(({ href, texto }) => (
+                    <li key={href}>
+                        <a href={href}>{texto}</a>
+                    </li>
+                ))}
             </ul>
- 
-
-        </div>
-     )   
+        </nav>
+    )
 }
 
 export default Navbar

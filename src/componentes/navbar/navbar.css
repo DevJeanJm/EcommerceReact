@@ -1,21 +1,24 @@
-.navbar{
-    width: 100vw;
-    padding: 2vh;
+.navbar {
+    width: 100%;
+    padding: 2vh 4vw;
     box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.25);
 }
+
 .navbar ul {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 90px;
+    flex-wrap: wrap;
+    gap: clamp(20px, 6vw, 90px);
     list-style: none;
 }
 
 .navbar a {
     position: relative;
     text-decoration: none;
-    color: #542B36;
+    color: var(--vinho);
     font-size: 20px;
+    transition: color 0.5s ease;
 }
 
 /* Sublinhado */
@@ -26,17 +29,17 @@
     height: 1px;
     bottom: 0;
     left: 50%;
-    background-color: #542B36;
+    background-color: var(--vinho);
     transform: translateX(-50%);
     transition: width 0.5s ease;
 }
 
 /* Efeito hover, quando colocamos o mouse em cima */
-.navbar a:hover::after {
+.navbar a:hover::after,
+.navbar a:focus-visible::after {
     width: 100%;
 }
 
 .navbar a:hover {
-    color: #8A5965;
-    transition: color 0.5s ease;
+    color: var(--vinho-claro);
 }

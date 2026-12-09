@@ -1,0 +1,93 @@
+.vitrineTitulo {
+    font-family: var(--font-titulo);
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 500;
+    color: var(--vinho);
+    text-align: center;
+    margin-bottom: 4vh;
+}
+
+.vitrineStatus {
+    text-align: center;
+    color: var(--vinho);
+}
+
+.vitrineGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 24px;
+    list-style: none;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px -6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.3);
+}
+
+.cardImagem {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 1 / 1;
+    background-color: var(--vinho);
+}
+
+.cardImagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Inicial do perfume, mostrada enquanto não há foto */
+.cardImagem span {
+    font-family: var(--font-cinzel);
+    font-size: 4rem;
+    color: var(--bege);
+}
+
+.cardCorpo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px;
+}
+
+.cardCasa {
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--bege);
+}
+
+.cardNome {
+    font-family: var(--font-playfair);
+    font-size: 1.3rem;
+    color: var(--vinho);
+}
+
+.cardConcentracao {
+    font-size: 0.8rem;
+    font-style: italic;
+    color: var(--vinho-claro);
+}
+
+.cardDescricao {
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.cardPreco {
+    margin-top: 6px;
+    font-weight: 700;
+    color: var(--vinho);
+}
