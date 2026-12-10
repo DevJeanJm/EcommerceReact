@@ -1,9 +1,10 @@
 import './index.css'
+import { Outlet } from 'react-router'
 import Banner1 from '../../componentes/banner1/banner1'
 import BannerLoja from '../../componentes/bannerLoja/bannerLoja'
 import Navbar from '../../componentes/navbar/navbar'
-import Vitrine from '../../componentes/vitrine/vitrine'
 
+// Layout comum a todas as páginas: o conteúdo de cada rota aparece no <Outlet />
 function Home() {
   return (
     <div className='home'>
@@ -14,7 +15,7 @@ function Home() {
       </header>
 
       <main className='mostruario'>
-        <Vitrine />
+        <Outlet />
       </main>
     </div>
   )

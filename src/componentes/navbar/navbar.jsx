@@ -1,20 +1,21 @@
 import './navbar.css'
+import { NavLink } from 'react-router'
 
-// Os links levam às seções da página. Quando houver páginas separadas,
-// troque por rotas (ex.: react-router).
 const links = [
-    { href: '#nicho', texto: 'Perfumes Nicho' },
-    { href: '#arabes', texto: 'Perfumes Árabes' },
-    { href: '#exclusivos', texto: 'Perfumes Exclusivos' },
+    { to: '/', texto: 'Perfumes Nicho' },
+    { to: '/exclusivos', texto: 'Perfumes Exclusivos' },
 ]
 
 function Navbar() {
     return (
         <nav className="navbar">
             <ul>
-                {links.map(({ href, texto }) => (
-                    <li key={href}>
-                        <a href={href}>{texto}</a>
+                {links.map(({ to, texto }) => (
+                    <li key={to}>
+                        {/* "end" faz o link "/" ficar ativo só na página inicial */}
+                        <NavLink to={to} end>
+                            {texto}
+                        </NavLink>
                     </li>
                 ))}
             </ul>

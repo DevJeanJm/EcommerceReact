@@ -36,7 +36,8 @@
 
 /* Efeito hover, quando colocamos o mouse em cima */
 .navbar a:hover::after,
-.navbar a:focus-visible::after {
+.navbar a:focus-visible::after,
+.navbar a.active::after {
     width: 100%;
 }
 
