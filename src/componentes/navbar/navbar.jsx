@@ -12,7 +12,7 @@ function Navbar() {
             <ul>
                 {links.map(({ to, texto }) => (
                     <li key={to}>
-                        {/* "end" faz o link "/" ficar ativo só na página inicial */}
+                        {/* "end" faz o link ficar ativo só na página inicial */}
                         <NavLink to={to} end>
                             {texto}
                         </NavLink>

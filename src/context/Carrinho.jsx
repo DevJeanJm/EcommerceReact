@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { CarrinhoContext } from './carrinhoContext'
+import { CarrinhoContext } from './carrinho.js'
 
 const CHAVE_STORAGE = 'ame-grasse-sacola'
 
@@ -14,7 +14,7 @@ function carregarSacola() {
 }
 
 // Guarda a sacola e disponibiliza as ações para o site inteiro
-function CarrinhoProvider({ children }) {
+function Carrinho({ children }) {
     const [itens, setItens] = useState(carregarSacola)
 
     useEffect(() => {
@@ -61,4 +61,4 @@ function CarrinhoProvider({ children }) {
     return <CarrinhoContext.Provider value={valor}>{children}</CarrinhoContext.Provider>
 }
 
-export default CarrinhoProvider
+export default Carrinho

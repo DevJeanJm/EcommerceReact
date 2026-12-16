@@ -1,0 +1,61 @@
+.cadastro {
+    max-width: 460px;
+    margin: 0 auto;
+}
+
+.cadastroTexto {
+    text-align: center;
+    color: var(--vinho-claro);
+    margin-bottom: 24px;
+}
+
+.cadastroForm {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 28px;
+}
+
+.cadastroCampo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cadastroCampo label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--vinho);
+}
+
+.cadastroCampo input {
+    padding: 12px;
+    border: 1px solid #d6ccc0;
+    border-radius: 6px;
+    background-color: var(--branco);
+    font-family: var(--font-jakarta);
+    font-size: 1rem;
+    color: var(--preto);
+    transition: border-color 0.3s ease;
+}
+
+.cadastroCampo input:focus {
+    outline: none;
+    border-color: var(--vinho);
+    box-shadow: 0 0 0 2px rgba(84, 43, 54, 0.15);
+}
+
+.cadastroCampo input[aria-invalid='true'] {
+    border-color: var(--erro);
+}
+
+.cadastroErro {
+    font-size: 0.8rem;
+    color: var(--erro);
+}
+
+.cadastroBotao {
+    margin-top: 6px;
+    padding: 14px;
+    font-size: 1rem;
+}

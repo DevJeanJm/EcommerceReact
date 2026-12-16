@@ -7,6 +7,10 @@
   --bege: #C2A36B;
   --preto: #171513;
   --branco: #F3EFE7;
+  --erro: #b3261e;
+
+  --sombra: 0 6px 18px -6px rgba(0, 0, 0, 0.2);
+  --sombra-forte: 0 12px 24px -8px rgba(0, 0, 0, 0.3);
 
   --font-titulo: "Cormorant Garamond", serif;
   --font-cinzel: "Cinzel Decorative", serif;
@@ -30,4 +34,89 @@ body {
   background-color: var(--branco);
   color: var(--preto);
   font-family: var(--font-jakarta);
+}
+
+/* ---------- Peças usadas em várias páginas ---------- */
+
+.tituloPagina {
+  font-family: var(--font-titulo);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 500;
+  color: var(--vinho);
+  text-align: center;
+  margin-bottom: 4vh;
+}
+
+.textoStatus {
+  text-align: center;
+  color: var(--vinho);
+  margin-bottom: 24px;
+}
+
+.caixa {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: var(--sombra);
+}
+
+.botaoPrimario,
+.botaoSecundario {
+  padding: 12px;
+  border: 1px solid var(--vinho);
+  border-radius: 6px;
+  font-family: var(--font-jakarta);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.botaoPrimario {
+  background-color: var(--vinho);
+  color: var(--branco);
+}
+
+.botaoPrimario:hover,
+.botaoPrimario:focus-visible {
+  background-color: var(--vinho-claro);
+  border-color: var(--vinho-claro);
+}
+
+.botaoSecundario {
+  background-color: transparent;
+  color: var(--vinho);
+}
+
+.botaoSecundario:hover,
+.botaoSecundario:focus-visible {
+  background-color: var(--vinho);
+  color: var(--branco);
+}
+
+.linkVoltar {
+  display: block;
+  text-align: center;
+  color: var(--vinho);
+  font-size: 0.9rem;
+}
+
+/* Nome da marca em letras pequenas, acima do nome do perfume */
+.textoCasa {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bege);
+}
+
+/* Textos secundários: "Preço sob consulta", volume em ml... */
+.textoSuave {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--vinho-claro);
+}
+
+.textoConsulta {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--vinho-claro);
 }

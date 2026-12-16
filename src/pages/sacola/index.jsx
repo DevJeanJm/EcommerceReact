@@ -1,8 +1,9 @@
 import './index.css'
 import { useState } from 'react'
 import { Link } from 'react-router'
-import { useCarrinho } from '../../context/carrinhoContext'
-import { formatarMoeda } from '../../utils/preco'
+import { useCarrinho } from '../../context/carrinho.js'
+import { formatarMoeda } from '../../utils/preco.js'
+import FotoPerfume from '../../componentes/fotoPerfume/fotoPerfume'
 
 function Sacola() {
     const { itens, alterarQuantidade, remover, limpar, totalItens, totalPreco, itensConsulta } = useCarrinho()
@@ -17,12 +18,12 @@ function Sacola() {
     if (finalizado) {
         return (
             <section className='sacola'>
-                <h2 className='vitrineTitulo'>Pedido recebido!</h2>
-                <p className='sacolaVazia'>
+                <h2 className='tituloPagina'>Pedido recebido!</h2>
+                <p className='textoStatus'>
                     Obrigado por comprar na Amê Grasse. Entraremos em contato para confirmar o pagamento
                     e os perfumes com preço a consultar.
                 </p>
-                <Link className='sacolaVoltar' to='/'>Continuar comprando</Link>
+                <Link className='linkVoltar' to='/'>Continuar comprando</Link>
             </section>
         )
     }
@@ -30,38 +31,32 @@ function Sacola() {
     if (itens.length === 0) {
         return (
             <section className='sacola'>
-                <h2 className='vitrineTitulo'>Sacola</h2>
-                <p className='sacolaVazia'>Sua sacola está vazia.</p>
-                <Link className='sacolaVoltar' to='/'>Ver perfumes</Link>
+                <h2 className='tituloPagina'>Sacola</h2>
+                <p className='textoStatus'>Sua sacola está vazia.</p>
+                <Link className='linkVoltar' to='/'>Ver perfumes</Link>
             </section>
         )
     }
 
     return (
         <section className='sacola'>
-            <h2 className='vitrineTitulo'>Sacola</h2>
+            <h2 className='tituloPagina'>Sacola</h2>
 
             <div className='sacolaConteudo'>
                 <ul className='sacolaLista'>
                     {itens.map((item) => (
-                        <li key={item.chave} className='sacolaItem'>
-                            <div className='sacolaImagem'>
-                                {item.imagem ? (
-                                    <img src={item.imagem} alt={`Frasco do perfume ${item.nome}`} />
-                                ) : (
-                                    <span aria-hidden='true'>{item.nome.charAt(0)}</span>
-                                )}
-                            </div>
+                        <li key={item.chave} className='sacolaItem caixa'>
+                            <FotoPerfume nome={item.nome} imagem={item.imagem} className='sacolaImagem' />
 
                             <div className='sacolaInfo'>
-                                <p className='cardCasa'>{item.casa}</p>
+                                <p className='textoCasa'>{item.casa}</p>
                                 <h3 className='sacolaNome'>{item.nome}</h3>
-                                {item.volume && <p className='sacolaVolume'>{item.volume} ml</p>}
-                                <p className='sacolaUnitario'>
+                                {item.volume && <p className='textoSuave'>{item.volume} ml</p>}
+                                <p className='textoSuave'>
                                     {item.preco != null ? (
                                         `${formatarMoeda(item.preco)} cada`
                                     ) : (
-                                        <span className='sacolaConsulta'>Preço sob consulta</span>
+                                        <span className='textoConsulta'>Preço sob consulta</span>
                                     )}
                                 </p>
                             </div>
@@ -88,7 +83,7 @@ function Sacola() {
                                 {item.preco != null ? (
                                     formatarMoeda(item.preco * item.quantidade)
                                 ) : (
-                                    <span className='sacolaConsulta'>A consultar</span>
+                                    <span className='textoConsulta'>A consultar</span>
                                 )}
                                 <button type='button' className='sacolaRemover' onClick={() => remover(item.chave)}>
                                     Remover
@@ -98,7 +93,7 @@ function Sacola() {
                     ))}
                 </ul>
 
-                <aside className='sacolaResumo'>
+                <aside className='sacolaResumo caixa'>
                     <h3>Resumo do pedido</h3>
 
                     <dl>
@@ -125,10 +120,10 @@ function Sacola() {
                         </p>
                     )}
 
-                    <button type='button' className='sacolaFinalizar' onClick={finalizarCompra}>
+                    <button type='button' className='botaoPrimario' onClick={finalizarCompra}>
                         Finalizar compra
                     </button>
-                    <Link className='sacolaVoltar' to='/'>Continuar comprando</Link>
+                    <Link className='linkVoltar' to='/'>Continuar comprando</Link>
                 </aside>
             </div>
         </section>
