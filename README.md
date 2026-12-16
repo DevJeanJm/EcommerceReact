@@ -1,16 +1,29 @@
-# React + Vite
+# React + Vite + PWA + MOCKAPI + LocalStorage
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## DESCRIÇÃO
+Projeto de Ecommerce simples com 2 telas de produtos, carrinho de compras e tela de cadastro. Construído com React como biblioteca de interface, Vite como ferramenta de servidor e desenvolvimento, PWA como ferramenta de aplicação web e Vercel como forma de hospedagem. Foi usado uma API externa (MOCKAPI) com 2 end points diferentes, e o LocalStorage como forma de armazenar dados localmente, usado na lógica de carrinho.
 
-Currently, two official plugins are available:
+Construído para testar e validar os conhecimentos com as ferramentas descritas acima, com um projeto que soluciona um problema real: um site de vendas simples para pequenos comércios.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## INSTRUÇÕES
+O acesso ao projeto pode ser feito através do comando:
 
-## React Compiler
+```bash
+git clone https://github.com/DevJeanJm/EcommerceReact.git
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Ou através do link (VERCEL): https://ecommerce-react-mocha-two.vercel.app/cadastro
 
-## Expanding the ESLint configuration
+## Uso
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Gere a build de produção e visualize o resultado:
+
+```bash
+npm run build ; npm run preview
+```
